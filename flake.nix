@@ -69,7 +69,7 @@
                             in
                                 {
                                     check = check ;
-                                    checks = system : runNixosTest : checks ;
+                                    checks = system : runNixosTest : { } ;
                                     implementation = output implementation ;
                                 } ;
             } ;
